@@ -9,6 +9,7 @@ allowBuilds:
 pmOnFail: ignore
 
 overrides:
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   # next pins postcss 8.4.31, which has known vulnerabilities
   postcss: $postcss
   # @ai-sdk/provider-utils 3.x still requires undici 5, which has no patched release
