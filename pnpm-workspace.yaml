@@ -14,5 +14,7 @@ overrides:
   minimatch@>=11.0.6 <=11.0.9: ^11.0.10
   # next pins postcss 8.4.31, which has known vulnerabilities
   postcss: $postcss
+  semver@>=6.0.0 <6.3.2: ^6.3.2
+  semver@>=7.0.0 <7.8.6: ^7.8.6
   # @ai-sdk/provider-utils 3.x still requires undici 5, which has no patched release
   undici@<6: ^6.29.1
