@@ -12,6 +12,7 @@ overrides:
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   css-what@>=2.0.0 <8.1.0: ^8.1.0
   minimatch@>=11.0.6 <=11.0.9: ^11.0.10
+  parse5@>=7.0.0 <8.1.1: ^8.1.1
   # next pins postcss 8.4.31, which has known vulnerabilities
   postcss: $postcss
   semver@>=6.0.0 <6.3.2: ^6.3.2
