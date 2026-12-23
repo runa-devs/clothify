@@ -46,7 +46,7 @@
     "clsx": "^2.1.1",
     "encoding-japanese": "^2.5.0",
     "framer-motion": "^12.43.0",
-    "hono": "^4.13.19",
+    "hono": "^4.13.26",
     "lucide-react": "^0.447.0",
     "nanoid": "^5.1.16",
     "next": "^15.5.29",
